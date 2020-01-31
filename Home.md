@@ -1,1 +1,1 @@
-![Proxmox GUI](https://www.google.com/search?q=proxmox+gui&rlz=1C1CHBF_enUS713US714&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjDwMzGhK3nAhXOna0KHXvND5YQ_AUoAXoECA0QAw&biw=1400&bih=718#imgrc=XKcIAvz-vAsVUM:)
+![Proxmox GUI]https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwi9ksnJhK3nAhURXK0KHd5TD7cQjRx6BAgBEAQ&url=https%3A%2F%2Fpve.proxmox.com%2Fwiki%2FGraphical_User_Interface&psig=AOvVaw0GpQj7V_4UxB03ORxLKnZo&ust=1580532510529045
