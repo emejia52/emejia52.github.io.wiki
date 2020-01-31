@@ -1,1 +1,1 @@
-![Proxmox GUI]https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwi9ksnJhK3nAhURXK0KHd5TD7cQjRx6BAgBEAQ&url=https%3A%2F%2Fpve.proxmox.com%2Fwiki%2FGraphical_User_Interface&psig=AOvVaw0GpQj7V_4UxB03ORxLKnZo&ust=1580532510529045
+![Proxmox GUI]https://pve.proxmox.com/pve-docs/images/screenshot/gui-datacenter-summary.png
