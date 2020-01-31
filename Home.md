@@ -1,1 +1,1 @@
-![ProxmoxGUI]https://pve.proxmox.com/pve-docs/images/screenshot/gui-datacenter-summary.png
+![ProxmoxGUI](https://pve.proxmox.com/pve-docs/images/screenshot/gui-datacenter-summary.png)
